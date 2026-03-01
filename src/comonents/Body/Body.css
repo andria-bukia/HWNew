@@ -1,0 +1,13 @@
+.body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url("https://hatrabbits.com/wp-content/uploads/2017/01/random.jpg");
+}
+
+h2{
+    color: palegreen;
+    font-size: 2.5rem;
+}

@@ -1,0 +1,14 @@
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    width: 100%;
+    background-color: #964e4e;
+    border-top: 2px solid #633333;
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.footer:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
